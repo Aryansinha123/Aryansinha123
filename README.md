@@ -35,22 +35,44 @@
 
 ### 💫 About Me
 
-```yaml
-identity:
-  name: Aryan Sinha
-  role: Full-Stack Engineer & Applied AI Researcher
-  institution: Vellore Institute of Technology (VIT Vellore)
-  current_focus:
-    - Benchmarking ConvNeXt-Small vs DenseNet121 on Chest X-Rays
-    - Adaptive reasoning path routing for sub-second AI agent response
-    - Production full-stack distributed systems & high-performance APIs
-  philosophy: "Turn bold, complex ideas into reliable, interactive software."
-```
+<table>
+  <tr>
+    <td width="62%" valign="top">
 
-* 🚀 **Full-Stack Craftsmanship:** Specialized in React/Next.js (App Router), Vue 3, Node.js/Express, modern state pipelines, and performant RESTful/Microservice designs.
-* 🧠 **Applied AI & Vision:** Active work on multimodal RAG systems, vector embeddings, fine-tuning medical imaging architectures, and LLM reasoning pipelines.
-* 🎨 **3D & Spatial Web:** Building immersive 3D interfaces and WebXR environments with Three.js and custom shaders.
-* ⚡ **Hackathons & Prototyping:** Passionate about rapid iteration, shipping MVPs in 24–48 hours without compromising code cleanliness.
+I'm a **full-stack engineer and applied AI builder** who likes taking an idea from a rough sketch to something people can actually click, talk to, and walk around in. I study at **VIT Vellore (SCOPE)**, and between classes I ship products, run experiments, and enter hackathons.
+
+My sweet spot sits where **solid backend engineering** meets **applied AI** and **immersive web experiences**.
+
+* 🚀 **Full-Stack Craftsmanship:** Next.js (App Router), Vue 3, Node.js/Express, REST APIs, and clean data models in SQL and NoSQL.
+* 🧠 **Applied AI & Vision:** RAG systems, LLM reasoning pipelines, and benchmarking deep models for medical imaging.
+* 🎨 **3D & Spatial Web:** Immersive Three.js and WebXR environments, from virtual museums to a 360° campus tour.
+* ⚡ **Hackathons & Prototyping:** Shipping MVPs in 24–48 hours without sacrificing code quality.
+
+> 💡 *"Turn bold, complex ideas into reliable, interactive software."*
+
+</td>
+    <td width="38%" valign="top">
+
+**📍 Snapshot**
+
+| | |
+| :-- | :-- |
+| 🎓 **Studying** | VIT Vellore |
+| 💼 **Experience** | 4 internships & roles |
+| 🛠️ **Builds** | Web · AI · 3D |
+| 🔭 **Exploring** | RAG · Agents · Vision |
+| 🏁 **Loves** | Hackathons |
+| 🤝 **Open to** | Collabs & internships |
+
+**🎯 Right now**
+
+![Medical Imaging](https://img.shields.io/badge/🩻_Medical_Imaging-0ea5e9?style=flat-square)
+![AI Agents](https://img.shields.io/badge/⚡_AI_Agents-818cf8?style=flat-square)
+![Three.js](https://img.shields.io/badge/🌐_Three.js_Migration-34d399?style=flat-square)
+
+</td>
+  </tr>
+</table>
 
 ---
 
@@ -209,31 +231,28 @@ identity:
 
 ### 🔬 Active Research & Engineering Fronts
 
-<br/>
-
-```mermaid
-flowchart LR
-    A["🩻 Medical Imaging AI<br/>DenseNet121 vs ConvNeXt-S Benchmark"] --> B["⚡ Adaptive Routing<br/>Sub-second Agent Reasoning"]
-    B --> C["🌐 Immersive Tech<br/>360° Virtual Campus (Three.js)"]
-    C --> D["🚢 Production Ship<br/>Reliable Microservices & Scalable UX"]
-    
-    style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#fff
-    style B fill:#0f172a,stroke:#818cf8,stroke-width:2px,color:#fff
-    style C fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#fff
-    style D fill:#0f172a,stroke:#f472b6,stroke-width:2px,color:#fff
-```
-
-- 🩻 **Chest X-Ray Diagnostic Benchmark:** Comparative performance analysis of modern ConvNeXt models versus classic DenseNet121 architectures on multi-label lung anomaly classification.
-- ⚡ **Low-Latency Agent Routing:** Designing decision graph heuristics that route queries dynamically between lightweight slims and high-parameter reasoning models.
-- 🌐 **360° Spatial Campus Experience:** Migrating custom panoramic viewers into a Three.js WebGL rendering pipeline with smooth spatial transitions.
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryansinha123&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=61afef&line=61afef&point=98c379" width="100%" alt="Activity Graph" />
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🩻 Chest X-Ray Benchmark</h4>
+      <img src="https://img.shields.io/badge/status-in_progress-0ea5e9?style=flat-square" alt="In progress" />
+      <p>Comparing <strong>ConvNeXt-Small</strong> against <strong>DenseNet121</strong> on multi-label chest X-ray classification, and benchmarking the results against published work.</p>
+      <p><code>PyTorch</code> · <code>ConvNeXt</code> · <code>DenseNet121</code> · <code>Medical Imaging</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚡ AMR: Adaptive Reasoning</h4>
+      <img src="https://img.shields.io/badge/status-research-818cf8?style=flat-square" alt="Research" />
+      <p>An adaptive reasoning approach for <strong>low-latency AI agents</strong>: deciding which reasoning path is worth taking so responses stay fast without losing answer quality.</p>
+      <p><code>AI Agents</code> · <code>LLMs</code> · <code>Latency</code> · <code>Research</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌐 VIT 360° Campus Tour</h4>
+      <img src="https://img.shields.io/badge/status-building-34d399?style=flat-square" alt="Building" />
+      <p>An interactive 360° virtual tour of the VIT campus with a directory, map, route guide, and themed tours, now moving from <strong>krpano to Three.js</strong>.</p>
+      <p><code>Three.js</code> · <code>WebGL</code> · <code>JavaScript</code> · <code>UI/UX</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
