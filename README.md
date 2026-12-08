@@ -24,7 +24,7 @@
     <img src="https://img.shields.io/badge/Repositories-100000?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Aryansinha123&color=61afef&style=for-the-badge&label=VISITORS" alt="Profile Views" />
+  
 </p>
 
 </div>
