@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,11,20&height=240&section=header&text=Aryan%20Sinha&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Architect%20%7C%20AI%20Systems%20%26%20Creative%20Technologist&descAlignY=58&descSize=19" width="100%" alt="Aryan Sinha Banner" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://git.io/typing-svg">
